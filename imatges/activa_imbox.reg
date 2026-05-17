@@ -1,0 +1,13 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\Software\Classes\imbox]
+@="URL:IMBox Protocol"
+"URL Protocol"=""
+
+[HKEY_CURRENT_USER\Software\Classes\imbox\shell]
+
+[HKEY_CURRENT_USER\Software\Classes\imbox\shell\open]
+
+[HKEY_CLASSES_ROOT\imbox\shell\open\command] -> es canvia per:
+[HKEY_CURRENT_USER\Software\Classes\imbox\shell\open\command]
+@="\"C:\\Users\\emregop\\AppData\\Local\\Programs\\IMBox\\IMBox.exe\""
