@@ -189,7 +189,7 @@
 
         .btn-accio:hover { opacity: 0.9; }
 
-        .btn-notion { background-color: #ffffff; color: #000000; }
+        .btn-lists { background-color: #0078d4; color: #ffffff; } /* Nou botó MS Lists */
         .btn-telegram { background-color: #26a5e4; }
         .btn-traca { background-color: #ca3434; }
         .btn-sheets { background-color: #107c41; }
@@ -373,8 +373,10 @@
             </div>
         </header>
 
+        <!-- ================= BLOC 1 ================= -->
         <div class="bloc-titol">🌅 Inici de la Guàrdia</div>
 
+        <!-- SECCIÓ 07:00 - 07:15 -->
         <div class="cronologia-item">
             <div class="cronologia-header" onclick="toggleAcordio(this)">
                 <div class="hora-tasca">
@@ -394,7 +396,7 @@
                 </ul>
 
                 <div class="bloc-enllaços-rapids">
-                    <a href="https://notion.so" target="_blank" class="btn-accio btn-notion">📋 Obrir Llibre de Novetats (Notion)</a>
+                    <a href="https://gencat-my.sharepoint.com/personal/sreg_gencat_cat/Lists/Llibre%20de%20Novetats%20%20GD0/20091.aspx?viewid=8d3308ac-50d1-4f8a-9a51-20c9132ee951" target="_blank" class="btn-accio btn-lists">📋 Llibre de Novetats (MS Lists)</a>
                     <a href="https://t.me/+57FR5_rb6UoxMTU0" target="_blank" class="btn-accio btn-telegram">💬 Obrir Canal Novetats (Telegram)</a>
                 </div>
 
@@ -428,6 +430,7 @@
             </div>
         </div>
 
+        <!-- SECCIÓ 07:15 - 07:30 -->
         <div class="cronologia-item">
             <div class="cronologia-header" onclick="toggleAcordio(this)">
                 <div class="hora-tasca">
@@ -439,6 +442,7 @@
             <div class="cronologia-content">
                 <p style="margin-bottom: 12px; font-weight: 500; color: var(--text-light);">Procediment obligatori de control logístic de l'estoc (Eines combinades):</p>
                 
+                <!-- PAS 1: TRAÇA BETA -->
                 <ul class="checklist">
                     <li>
                         <input type="checkbox"> 
@@ -460,6 +464,7 @@
                     </div>
                 </div>
 
+                <!-- PAS 2: GOOGLE SHEETS -->
                 <ul class="checklist" style="margin-top: 15px;">
                     <li>
                         <input type="checkbox"> 
@@ -481,6 +486,7 @@
                     </div>
                 </div>
 
+                <!-- PAS 3: TRUCADES -->
                 <ul class="checklist" style="margin-top: 15px;">
                     <li>
                         <input type="checkbox"> 
@@ -490,6 +496,7 @@
                     </li>
                 </ul>
 
+                <!-- PAS 4: WHATSAPP LOGÍSTICA -->
                 <ul class="checklist" style="margin-top: 15px;">
                     <li>
                         <input type="checkbox"> 
@@ -513,6 +520,7 @@
             </div>
         </div>
 
+        <!-- SECCIÓ 07:30 - 08:15 -->
         <div class="cronologia-item">
             <div class="cronologia-header" onclick="toggleAcordio(this)">
                 <div class="hora-tasca">
@@ -533,6 +541,7 @@
             </div>
         </div>
 
+        <!-- SECCIÓ 08:15 - 09:00 -->
         <div class="cronologia-item">
             <div class="cronologia-header" onclick="toggleAcordio(this)">
                 <div class="hora-tasca">
@@ -559,6 +568,7 @@
             </div>
         </div>
 
+        <!-- ================= BLOC 2 ================= -->
         <div class="bloc-titol">☀️ Activitat Diària</div>
 
         <div class="cronologia-item">
@@ -645,6 +655,7 @@
             </div>
         </div>
 
+        <!-- ================= BLOC 3 ================= -->
         <div class="bloc-titol">🌙 Tancament i Descans</div>
 
         <div class="cronologia-item">
@@ -675,6 +686,7 @@
 
     </div>
 
+    <!-- ================= FINESTRA EMERGENT (MODAL) DE CREDENCIALS ================= -->
     <div id="modalCredencials" class="modal">
         <div class="modal-content">
             <span class="tanca-modal" onclick="tancarModal('modalCredencials')">&times;</span>
@@ -705,7 +717,9 @@
         </div>
     </div>
 
+    <!-- ================= FINESTRA EMERGENT (MODAL) DE BIBLIOTECA ================= -->
     <div id="modalBiblioteca" class="modal">
+        <!-- Ampliat a 800px perquè capiguin bé tots els botons a dalt -->
         <div class="modal-content" style="max-width: 800px;">
             <span class="tanca-modal" onclick="tancarModal('modalBiblioteca')">&times;</span>
             <h2>📚 Biblioteca Central i Eines del GD0</h2>
@@ -718,6 +732,7 @@
                     <a href="manuals/procediment_bookmarklet.pdf" target="_blank" class="btn-accio btn-pdf">📖 Guia PDF</a>
                 </div>
                 
+                <!-- Desplegable imatge Bookmarklet -->
                 <div id="guiaVisualBookmarklet" class="sub-guia-container" style="margin-left:0; margin-top:15px; border-style: solid;">
                     <img src="imatges/bookmarklet_RutaSortida_REG.png" alt="Infografia funcionament Bookmarklet" class="guia-imatge" id="imgBookmarklet" onerror="mostraAlertaImatge('imgBookmarklet', 'alertaBkm')">
                     <div id="alertaBkm" class="txt-alerta-imatge" style="display:none;">
@@ -730,13 +745,13 @@
                 <h3>🚒 Manuals de Vehicles i Equipament</h3>
                 <div style="display: flex; gap: 10px; margin-top: 10px; flex-wrap: wrap;">
                     <a href="manuals/cabrestany.pdf" target="_blank" class="btn-accio btn-pdf">⚙️ Manual del Cabrestany</a>
-                    
                     <a href="#" class="btn-accio btn-pdf" onclick="alert('Properament enllaçarem manuals/fitxa_vehicle.pdf')">📄 Fitxa Tècnica 2.00.91</a>
                 </div>
             </div>
         </div>
     </div>
 
+    <!-- ================= SCRIPTS DE FUNCIONAMENT ================= -->
     <script>
         // Funció per obrir/tancar els blocs desplegables de la cronologia
         function toggleAcordio(element) {
